@@ -22,4 +22,4 @@ class CircleShape(pygame.sprite.Sprite):
         pass
 
     def is_colliding(self, other):
-        return self.position.distance_to(other.position)
+        return self.position.distance_to(other.position) < self.radius + other.radius
